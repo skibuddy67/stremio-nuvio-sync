@@ -52,6 +52,6 @@ Backups: `EMAIL=... PASSWORD=... bun scripts/backup.ts backups/<name>`.
 
 ## Deploy
 
-Image: `ghcr.io/piratetokenthemesong/stremio-nuvio-sync:latest` (multi-arch).
+Image: `ghcr.io/skibuddy67/stremio-nuvio-sync:latest` (multi-arch).
 State on `/data`. Behind NPM, keep the app private and put PocketID in front
 (`docs/sso.md`); if NPM is the only route, `APP_PASSWORD` can stay empty.

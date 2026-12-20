@@ -1,7 +1,7 @@
 services:
   sync:
     build: .
-    image: ghcr.io/piratetokenthemesong/stremio-nuvio-sync:latest
+    image: ghcr.io/skibuddy67/stremio-nuvio-sync:latest
     container_name: stremio-nuvio-sync
     restart: unless-stopped
     ports:

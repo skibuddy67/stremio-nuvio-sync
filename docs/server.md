@@ -9,7 +9,7 @@ docker compose up -d --build
 ```
 
 The compose file builds locally and uses `./data` for state. The published image
-is `ghcr.io/piratetokenthemesong/stremio-nuvio-sync:latest` (multi-arch,
+is `ghcr.io/skibuddy67/stremio-nuvio-sync:latest` (multi-arch,
 `linux/amd64` + `linux/arm64`) if you prefer to deploy from a registry.
 
 | | |
